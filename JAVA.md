@@ -1,3 +1,5 @@
+SOURCE: https://google-styleguide.googlecode.com/svn/trunk/javaguide.html#s4.1-braces
+
 # Braces 
 * Braces are used with if, else, for, do and while statements, even when the body is empty or contains only a single statement.
 * Line break before the opening brace.
